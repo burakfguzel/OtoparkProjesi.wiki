@@ -6,7 +6,11 @@ Bu proje de, Akıllı Otopark Sistemleri’ne örnek bir çalışma sürdürülm
 
 ## Project Documents (SlideShare)
 https://www.slideshare.net/BurakFrasgzel/akll-otopark-sistemi-198364656
+
 This PDF including three documents
+
 1- SRS Document - Usecase Diagrams
+
 2- SDD Document - UML Diagrams
+
 3- STD Document - Test Document 
